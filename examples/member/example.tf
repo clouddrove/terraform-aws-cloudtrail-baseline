@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "eu-west-1"
+  region = "ca-central-1"
 }
 
 data "aws_caller_identity" "current" {}
@@ -17,7 +17,7 @@ module "cloudtrail" {
   account_type                      = "member"
   cloudwatch_logs_retention_in_days = 365
   cloudwatch_logs_group_name        = "cloudtrail-log-group"
-  key_arn                           = "arn:aws:kms:eu-west-1:xxxxxxxxxxx:key/9f3b66a0-3a38-4ed3-ab34-5e47c7e3604b"
+  key_arn                           = "arn:aws:kms:ca-central-1:xxxxxxxxxxx:key/9f3b66a0-3a38-4ed3-ab34-5e47c7e3604b"
 
   s3_bucket_name     = "logs-bucket-cd"
   s3_log_bucket_name = "logs-bucket-cd-logs"
